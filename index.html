@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LISA S. | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&family=Prompt:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-pink: #FF85B3;
+            --soft-pink: #FFC1D6;
+            --light-bg: #FFFFFF;
+            --accent-blue: #A0E7E5;
+            --text-dark: #333333;
+            --glass: rgba(255, 255, 255, 0.9);
+        }
+
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Kanit', sans-serif;
+            margin: 0;
+            background-color: #FFF9FB;
+            color: var(--text-dark);
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            font-family: 'Prompt', sans-serif;
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--primary-pink);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li { margin-left: 25px; }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 400;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover { color: var(--primary-pink); }
+
+        /* Sections */
+        section {
+            padding: 100px 10% 60px;
+            min-height: 80vh;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #FFF0F5 0%, #FFE4E1 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-family: 'Prompt', sans-serif;
+            color: var(--primary-pink);
+            margin-bottom: 10px;
+        }
+
+        /* Business Cards */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 10px 20px rgba(255, 133, 179, 0.1);
+            border: 1px solid var(--soft-pink);
+            transition: 0.3s;
+        }
+
+        .card:hover { transform: translateY(-10px); }
+
+        .biz-tag {
+            display: inline-block;
+            background: var(--primary-pink);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            margin-bottom: 15px;
+        }
+
+        /* Dream Section - Visual List */
+        .dream-container {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .dream-box {
+            background: var(--accent-blue);
+            padding: 15px 25px;
+            border-radius: 50px;
+            font-weight: 600;
+            color: #444;
+        }
+
+        /* Footer */
+        footer {
+            background: #f8f8f8;
+            padding: 40px;
+            text-align: center;
+            border-top: 1px solid #eee;
+        }
+
+        h2 {
+            font-family: 'Prompt', sans-serif;
+            color: var(--primary-pink);
+            font-size: 2rem;
+        }
+
+        .highlight-box {
+            background: white;
+            border-left: 5px solid var(--primary-pink);
+            padding: 20px;
+            margin: 10px 0;
+            border-radius: 0 15px 15px 0;
+        }
+
+        @media (max-width: 768px) {
+            nav { padding: 15px 20px; }
+            nav ul { display: none; } /* สำหรับ Mobile แนะนำให้ขยายต่อเป็น Hamburger Menu */
+            .hero h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">LISA.S</div>
+        <ul>
+            <li><a href="#home">หน้าแรก</a></li>
+            <li><a href="#education">การศึกษา</a></li>
+            <li><a href="#experience">งานและธุรกิจ</a></li>
+            <li><a href="#lifestyle">ไลฟ์สไตล์</a></li>
+            <li><a href="#dreams">ความฝัน</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div style="font-size: 4rem; margin-bottom: 20px;">🌸</div>
+        <h1>ศรศิวรรณ์ สีสุข</h1>
+        <p style="font-size: 1.2rem; color: #777;">ID: 6757200121 | "ความสุขคือการเรียนรู้และพลังบวก"</p>
+        <div style="margin-top: 20px;">
+            <span class="dream-box" style="background: white; border: 2px solid var(--primary-pink); color: var(--primary-pink);">Introvert | Positive Mindset</span>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2>🎓 ประวัติการศึกษา</h2>
+        <div class="highlight-box">
+            <strong>ระดับปริญญาเอก (Current)</strong><br>
+            คณะมนุษยศาสตร์และวิเทศศึกษา สาขาภาษาศาสตร์ประยุกต์ - มหาวิทยาลัยนานาชาติ Jarow
+        </div>
+        <div class="highlight-box">
+            <strong>ระดับปริญญาโท</strong><br>
+            คณะนวัตกรรมศึกษา สาขาการออกแบบการศึกษา - มหาวิทยาลัยนานาชาติ Haltan
+        </div>
+        <div class="highlight-box">
+            <strong>ระดับปริญญาตรี</strong><br>
+            คณะครุศาสตร์ สาขาวิชาการสอนภาษาอังกฤษ - มหาวิทยาลัยนานาชาติ Haltamcon
+        </div>
+    </section>
+
+    <section id="experience" style="background-color: #FFF5F7;">
+        <h2>💼 ประสบการณ์ & ธุรกิจส่วนตัว</h2>
+        <div class="grid">
+            <div class="card">
+                <span class="biz-tag">งานประจำ</span>
+                <h3>ผู้พัฒนาผู้เรียน</h3>
+                <p>โรงเรียนนานาชาติแอลบี (LB International School)</p>
+            </div>
+            <div class="card">
+                <span class="biz-tag">ธุรกิจส่วนตัว</span>
+                <h3>ร้านหนังสือ (Bookshop)</h3>
+                <p>พื้นที่สำหรับคนรักการอ่านและค้นคว้าหาความรู้</p>
+            </div>
+            <div class="card">
+                <span class="biz-tag">ธุรกิจส่วนตัว</span>
+                <h3>บาร์นั่งชิล (Chill Bar)</h3>
+                <p>สถานที่พักผ่อนหย่อนใจในบรรยากาศเป็นกันเอง</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="lifestyle">
+        <h2>✨ ตัวตนและไลฟ์สไตล์</h2>
+        <div class="grid">
+            <div class="card" style="background: var(--glass);">
+                <h3>ความชอบส่วนตัว</h3>
+                <ul>
+                    <li>งานอดิเรก: อ่านหนังสือ, ดูหนัง</li>
+                    <li>สถานที่: ห้องสมุด, ทะเล</li>
+                    <li>อาหาร: สเต็ก & ชาไทย</li>
+                </ul>
+            </div>
+            <div class="card" style="background: var(--glass);">
+                <h3>ศิลปินในดวงใจ</h3>
+                <p>LISA (ลลิษา มโนบาล) & Jungkook (BTS)</p>
+                <p><i>"ชอบเสพสื่อการพัฒนาตัวเองและคำสอนธรรมะ"</i></p>
+            </div>
+        </div>
+        <div style="margin-top: 40px; text-align: center; font-style: italic; color: var(--primary-pink);">
+            "สบายใจเมื่ออยู่กับคนที่มี Mindset เปิดกว้าง และเป็นพลังบวกให้กัน"
+        </div>
+    </section>
+
+    <section id="dreams" style="background: linear-gradient(to bottom, #FFF5F7, #A0E7E5);">
+        <h2>🚀 ความฝันและเป้าหมาย</h2>
+        <p>ความสุขที่อยากออกไปสัมผัสโลกกว้างในรูปแบบที่แตกต่าง:</p>
+        <div class="dream-container">
+            <div class="dream-box">🌲 เดินป่า (Hiking)</div>
+            <div class="dream-box">🪂 กระโดดร่ม (Skydiving)</div>
+            <div class="dream-box">🤿 ดำน้ำ (Scuba Diving)</div>
+        </div>
+    </section>
+
+    <footer>
+        <p><strong>ศรศิวรรณ์ สีสุข (ลิษา)</strong></p>
+        <p style="font-size: 0.9rem; color: #888;">Designed with Pink Tone & Positive Vibes</p>
+    </footer>
+
+</body>
+</html>
